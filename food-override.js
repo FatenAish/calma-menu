@@ -2,6 +2,7 @@
 (() => {
   const categories = [
 ["sandwiches","Sandwiches","الساندويشات"],
+["pasta","Pasta","الباستا"],
     [
         "meals",
         "Meals",
@@ -29,6 +30,7 @@
 ["sandwiches","Turkey & Cheese Sandwich – Brown Bread","ساندويش تيركي وجبنة خبز أسمر","3.50",null,[],"assets/turkey-brown.webp"],
 ["sandwiches","Halloumi Sandwich","ساندويش حلوم","2.50",null,[],"assets/halloumi-white.webp"],
 ["sandwiches","Halloumi Sandwich – Brown Bread","ساندويش حلوم خبز أسمر","3.25",null,[],"assets/halloumi-brown.webp"],
+["pasta","Pasta Salad","سلطة باستا","2.50",null,[],"assets/pasta-salad.webp"],
     [
         "meals",
         "Beef Burger Meal",
@@ -216,10 +218,14 @@
       const orig=findImage(imageNames);
       const fromOld=orig&&(orig.getAttribute('src')||orig.getAttribute('data-src'));
       // Plate dishes must show food on plates, not the old branded takeaway boxes.
-      image.src=(kind==='sandwiches' || en==='Chicken Tenders Meal') && fallback ? fallback : (fromOld||fallback||'assets/category-foodmenu.webp');
+      image.src=(kind==='sandwiches' || kind==='pasta' || en==='Chicken Tenders Meal') && fallback ? fallback : (fromOld||fallback||'assets/category-foodmenu.webp');
       image.onerror=()=>{image.onerror=null;image.src='assets/category-foodmenu.webp';};
       const name=create('h4','cf-name',en);
       const nameAr=create('span','', '('+ar+')');nameAr.lang='ar';nameAr.dir='rtl';name.append(nameAr);
+      if(en==='Pasta Salad'){
+        const desc=create('span','','Lettuce, cucumber, black olives, corn & Doritos');desc.lang='en';desc.dir='ltr';desc.style.cssText='direction:ltr;font-size:12px;color:#806b5d;font-weight:400';
+        const descAr=create('span','','خس، خيار، زيتون أسود، ذرة ودوريتوس');descAr.lang='ar';descAr.dir='rtl';descAr.style.cssText='font-size:12px;color:#806b5d;font-weight:400';name.append(desc,descAr);
+      }
       const prices=create('div','cf-prices');prices.dir='ltr';
       const line=(amount,desc)=>{
         const block=create('div','cf-price'+(desc?'':' cf-price-only'));
