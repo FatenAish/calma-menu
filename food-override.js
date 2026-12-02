@@ -1,6 +1,7 @@
 /* CALMA food menu reactivated 2026-10-19: 12 approved items, previous photos reused. */
 (() => {
   const categories = [
+["sandwiches","Sandwiches","الساندويشات"],
     [
         "meals",
         "Meals",
@@ -24,6 +25,10 @@
 ];
   // [group, English name, Arabic name, JOD price, meal alternative, previous photo names, previous fallback photo]
   const items = [
+["sandwiches","Turkey & Cheese Sandwich","ساندويش تيركي وجبنة","2.50",null,[],"assets/turkey-white.webp"],
+["sandwiches","Turkey & Cheese Sandwich – Brown Bread","ساندويش تيركي وجبنة خبز أسمر","3.50",null,[],"assets/turkey-brown.webp"],
+["sandwiches","Halloumi Sandwich","ساندويش حلوم","2.50",null,[],"assets/halloumi-white.webp"],
+["sandwiches","Halloumi Sandwich – Brown Bread","ساندويش حلوم خبز أسمر","3.25",null,[],"assets/halloumi-brown.webp"],
     [
         "meals",
         "Beef Burger Meal",
