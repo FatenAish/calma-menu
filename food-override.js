@@ -26,7 +26,7 @@
 ["sandwiches","Halloumi Sandwich","ساندويش حلوم","2.50",null,[],"assets/halloumi-white.webp"],
 ["sandwiches","Halloumi Sandwich – Brown Bread","ساندويش حلوم خبز أسمر","3.25",null,[],"assets/halloumi-brown.webp"],
 ["pasta","Pasta Salad","سلطة باستا","2.50",null,[],"assets/pasta-salad.webp"],
-["pasta","Yalanji","يلانجي","2.50",null,[],"assets/yalanji.webp"],
+["pasta","Yalanji (Stuffed Grape Leaves)","يلانجي محشي","2.50",null,[],"assets/yalanji.webp"],
     [
         "meals",
         "Beef Burger Meal",
@@ -188,10 +188,6 @@
       if(en==='Pasta Salad'){
         const desc=create('span','','Lettuce, cucumber, black olives, corn & Doritos');desc.lang='en';desc.dir='ltr';desc.style.cssText='direction:ltr;font-size:12px;color:#806b5d;font-weight:400';
         const descAr=create('span','','خس، خيار، زيتون أسود، ذرة ودوريتوس');descAr.lang='ar';descAr.dir='rtl';descAr.style.cssText='font-size:12px;color:#806b5d;font-weight:400';name.append(desc,descAr);
-      }
-      if(en==='Yalanji'){
-        const desc=create('span','','3 stuffed grape leaves with pomegranate & pomegranate molasses');desc.lang='en';desc.dir='ltr';desc.style.cssText='direction:ltr;font-size:12px;color:#806b5d;font-weight:400';
-        const descAr=create('span','','3 حبات ورق عنب مع الرمان ودبس الرمان');descAr.lang='ar';descAr.dir='rtl';descAr.style.cssText='font-size:12px;color:#806b5d;font-weight:400';name.append(desc,descAr);
       }
       const prices=create('div','cf-prices');prices.dir='ltr';
       const line=(amount,desc)=>{
