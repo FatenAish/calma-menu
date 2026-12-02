@@ -17,11 +17,6 @@
         "nuggets",
         "Nuggets",
         "الناجتس"
-    ],
-    [
-        "salads",
-        "Salads",
-        "السلطات"
     ]
 ];
   // [group, English name, Arabic name, JOD price, meal alternative, previous photo names, previous fallback photo]
@@ -145,41 +140,8 @@
             "Chicken Nuggets"
         ],
         "https://images.unsplash.com/photo-1696265498747-efc4c0dd7b98?auto=format&fit=crop&w=420&q=75"
-    ],
-    [
-        "salads",
-        "Chicken Tenders Salad",
-        "سلطة تندر",
-        "4.00",
-        null,
-        [
-            "Chicken Tenders Salad",
-            "Chicken Salad"
-        ],
-        "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=420&auto=format&fit=crop&q=75"
-    ],
-    [
-        "salads",
-        "Caesar Salad",
-        "سلطة سيزر",
-        "3.00",
-        null,
-        [
-            "Caesar Salad"
-        ],
-        "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=420&auto=format&fit=crop&q=75"
-    ],
-    [
-        "salads",
-        "Chicken Caesar Salad",
-        "سلطة سيزر مع دجاج",
-        "4.50",
-        null,
-        [
-            "Chicken Caesar Salad"
-        ],
-        "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=420&auto=format&fit=crop&q=75"
     ]
+
 ];
   const norm = value => (value||'').toLowerCase().trim().replace(/\s+/g,' ');
   const originalCards = [...document.querySelectorAll('article.product-card[data-menu-name]')];
