@@ -238,6 +238,13 @@
         return block;
       };
       prices.append(line(price,meal?'Sandwich':null));
+      if(en==='Pasta Salad'){
+        const chicken=create('div','cf-chicken-addon');
+        chicken.style.cssText='width:100%;box-sizing:border-box;text-align:right;font:400 12px/1.5 Tajawal,Arial,sans-serif;color:#806b5d;padding:0 0 2px';
+        const english=create('div','','With chicken +2.00 JOD');english.lang='en';english.dir='ltr';
+        const arabic=create('div','','مع دجاج +2 دينار');arabic.lang='ar';arabic.dir='rtl';
+        chicken.append(english,arabic);prices.append(chicken);
+      }
       if(meal)prices.append(line(meal,'Meal'));
       card.append(image,name,prices);
       grid.append(card);
