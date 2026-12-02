@@ -2,7 +2,7 @@
 (() => {
   const categories = [
 ["sandwiches","Sandwiches","الساندويشات"],
-["pasta","Pasta","الباستا"],
+["pasta","Appetizers","المقبلات"],
     [
         "meals",
         "Meals",
