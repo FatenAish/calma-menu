@@ -99,7 +99,7 @@
       return;
     }
   }
-  const dedicatedPhotos = {"Hot Matcha":"assets/hot-matcha-calma.webp","Hot Hazelnut Matcha":"assets/hot-hazelnut-matcha-calma.webp","Hot Caramel Matcha":"assets/hot-caramel-matcha-calma.webp","Hot Vanilla Matcha":"assets/hot-vanilla-matcha-calma.webp","Iced Matcha":"assets/iced-matcha-calma.webp","Iced Hazelnut Matcha":"assets/iced-hazelnut-matcha-calma.webp","Iced Caramel Matcha":"assets/iced-caramel-matcha-calma.webp","Iced Vanilla Matcha":"assets/iced-vanilla-matcha-calma.webp","Iced Shaken":"assets/iced-shaking-calma.webp"};
+  const dedicatedPhotos = {"Sahlab":"assets/sahlab.webp","Hot Matcha":"assets/hot-matcha-calma.webp","Hot Hazelnut Matcha":"assets/hot-hazelnut-matcha-calma.webp","Hot Caramel Matcha":"assets/hot-caramel-matcha-calma.webp","Hot Vanilla Matcha":"assets/hot-vanilla-matcha-calma.webp","Iced Matcha":"assets/iced-matcha-calma.webp","Iced Hazelnut Matcha":"assets/iced-hazelnut-matcha-calma.webp","Iced Caramel Matcha":"assets/iced-caramel-matcha-calma.webp","Iced Vanilla Matcha":"assets/iced-vanilla-matcha-calma.webp","Iced Shaken":"assets/iced-shaking-calma.webp"};
   const createCard = (name, ar, category) => {
     const source = originals.get(matching[name] || name);
     const photo = source || originals.get(photoFallback[name]);

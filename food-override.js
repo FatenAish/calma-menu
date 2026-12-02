@@ -216,7 +216,7 @@
       const orig=findImage(imageNames);
       const fromOld=orig&&(orig.getAttribute('src')||orig.getAttribute('data-src'));
       // Plate dishes must show food on plates, not the old branded takeaway boxes.
-      image.src=(en==='Chicken Tenders Meal' && fallback) ? fallback : (fromOld||fallback||'assets/category-foodmenu.webp');
+      image.src=(kind==='sandwiches' || en==='Chicken Tenders Meal') && fallback ? fallback : (fromOld||fallback||'assets/category-foodmenu.webp');
       image.onerror=()=>{image.onerror=null;image.src='assets/category-foodmenu.webp';};
       const name=create('h4','cf-name',en);
       const nameAr=create('span','', '('+ar+')');nameAr.lang='ar';nameAr.dir='rtl';name.append(nameAr);
