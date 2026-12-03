@@ -7,7 +7,7 @@
     ['Special','Calma Special Love Melon','كالما سبيشل لوف ميلون','5.50'],
     ['Special','Calma Special Vanilla & Havana','كالما سبيشل فانيلا وهافانا','5.50'],
     ['Flavours','Double Apple Mazaya','تفاحتين مزايا','4.90'],
-    ['Flavours','Special Queen','سبيشل كوين','4.90'],
+    ['Flavours','Special Queen','سبيشل كوين','5.50'],
     ['Flavours','Licorice','سوس','4.90'],
     ['Flavours','Mastic','مستكة','4.90'],
     ['Flavours','Gum & Cinnamon','علكة وقرفة','4.90'],
