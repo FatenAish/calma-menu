@@ -166,7 +166,10 @@
   fragment.append(create('h2','cf-title','Food Menu'));
   const sub=create('p','cf-title-ar','قائمة الطعام');
   sub.lang='ar';sub.dir='rtl';fragment.append(sub);
+  // Temporarily hide these categories; retain all products, prices and images for later reactivation.
+  const hiddenCategories = new Set(['sandwiches','pasta']);
   for(const [cat,title,arTitle] of categories){
+    if(hiddenCategories.has(cat)) continue;
     const group=create('div','cf-group');
     const heading=create('h3','',title);
     const label=create('span','',arTitle);label.lang='ar';label.dir='rtl';
