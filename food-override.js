@@ -8,16 +8,6 @@
         "meals",
         "Meals",
         "الوجبات"
-    ],
-    [
-        "fries",
-        "Fries",
-        "البطاطا"
-    ],
-    [
-        "nuggets",
-        "Nuggets",
-        "الناجتس"
     ]
 ];
   // [group, English name, Arabic name, JOD price, meal alternative, previous photo names, previous fallback photo]
@@ -67,68 +57,6 @@
             "Spicy Crispy Chicken Sandwich",
             "Crispy Chicken"
         ]
-    ],
-    [
-        "fries",
-        "French Fries",
-        "بطاطا عادية",
-        "2.00",
-        null,
-        [
-            "French Fries",
-            "Fries"
-        ],
-        "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=420&auto=format&fit=crop&q=75"
-    ],
-    [
-        "fries",
-        "Potato Wedges",
-        "بطاطا ويجز",
-        "2.25",
-        null,
-        [
-            "Potato Wedges",
-            "Wedges"
-        ],
-        "https://images.unsplash.com/photo-1773848948025-275cc700d34a?auto=format&fit=crop&w=420&q=75"
-    ],
-    [
-        "fries",
-        "Curly Fries",
-        "بطاطا كيرلي",
-        "2.50",
-        null,
-        [
-            "Curly Fries",
-            "Curly Potatoes",
-            "Curly Wedges",
-            "Curly"
-        ],
-        "assets/category-foodmenu.webp"
-    ],
-    [
-        "nuggets",
-        "Chicken Nuggets (6 Pieces)",
-        "ناجتس دجاج 6 حبات",
-        "2.25",
-        null,
-        [
-            "Nuggets",
-            "Chicken Nuggets"
-        ],
-        "https://images.unsplash.com/photo-1696265498747-efc4c0dd7b98?auto=format&fit=crop&w=420&q=75"
-    ],
-    [
-        "nuggets",
-        "Chicken Nuggets (9 Pieces)",
-        "ناجتس دجاج 9 حبات",
-        "3.25",
-        null,
-        [
-            "Nuggets",
-            "Chicken Nuggets"
-        ],
-        "https://images.unsplash.com/photo-1696265498747-efc4c0dd7b98?auto=format&fit=crop&w=420&q=75"
     ]
 
 ];
