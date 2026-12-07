@@ -167,7 +167,8 @@
   const sub=create('p','cf-title-ar','قائمة الطعام');
   sub.lang='ar';sub.dir='rtl';fragment.append(sub);
   // Temporarily hide these categories; retain all products, prices and images for later reactivation.
-  const hiddenCategories = new Set(['sandwiches','pasta']);
+  const hiddenCategories = new Set();
+  const hiddenItems = new Set(['Pasta Salad']);
   for(const [cat,title,arTitle] of categories){
     if(hiddenCategories.has(cat)) continue;
     const group=create('div','cf-group');
@@ -176,7 +177,7 @@
     heading.append(label);
     group.append(heading);
     const grid=create('div','cf-grid');
-    for(const [kind,en,ar,price,meal,imageNames,fallback] of items.filter(item=>item[0]===cat)){
+    for(const [kind,en,ar,price,meal,imageNames,fallback] of items.filter(item=>item[0]===cat && !hiddenItems.has(item[1]))){
       const card=create('article','product-card cf-card');
       card.dataset.menuName=en;
       const image=create('img','product-image cf-img');
