@@ -168,7 +168,7 @@
   sub.lang='ar';sub.dir='rtl';fragment.append(sub);
   // Temporarily hide these categories; retain all products, prices and images for later reactivation.
   const hiddenCategories = new Set();
-  const hiddenItems = new Set(['Pasta Salad']);
+  const hiddenItems = new Set();
   for(const [cat,title,arTitle] of categories){
     if(hiddenCategories.has(cat)) continue;
     const group=create('div','cf-group');
@@ -211,6 +211,11 @@
         const english=create('div','','With chicken +2.00 JOD');english.lang='en';english.dir='ltr';
         const arabic=create('div','','مع دجاج +2 دينار');arabic.lang='ar';arabic.dir='rtl';
         chicken.append(english,arabic);prices.append(chicken);
+        const tuna=create('div','cf-chicken-addon');
+        tuna.style.cssText=chicken.style.cssText;
+        const tunaEn=create('div','','With tuna +1.50 JOD');tunaEn.lang='en';tunaEn.dir='ltr';
+        const tunaAr=create('div','','مع تونا +1.5 دينار');tunaAr.lang='ar';tunaAr.dir='rtl';
+        tuna.append(tunaEn,tunaAr);prices.append(tuna);
       }
       if(meal)prices.append(line(meal,'Meal'));
       card.append(image,name,prices);
