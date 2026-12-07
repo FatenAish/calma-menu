@@ -33,7 +33,7 @@
         "meals",
         "Beef Burger Meal",
         "وجبة برغر لحمة",
-        "4.50",
+        "5.00",
         null,
         [
             "Classic Burger",
@@ -46,7 +46,7 @@
         "meals",
         "Chicken Burger Meal",
         "وجبة برغر دجاج",
-        "4.50",
+        "5.00",
         null,
         [
             "Chicken Burger",
@@ -57,22 +57,9 @@
     ],
     [
         "meals",
-        "Chicken Tenders Meal",
-        "وجبة تندر",
-        "4.50",
-        null,
-        [
-            "Chicken Tenders Plate",
-            "Chicken Tenders",
-            "Tenders"
-        ],
-        "https://images.pexels.com/photos/37228290/pexels-photo-37228290/free-photo-of-crispy-chicken-tenders-and-fries-with-sauces.jpeg?auto=compress&fit=crop&w=420&h=420"
-    ],
-    [
-        "meals",
         "Zinger Meal",
         "وجبة زنجر",
-        "4.50",
+        "5.00",
         null,
         [
             "Zinger",
@@ -187,7 +174,7 @@
       const orig=findImage(imageNames);
       const fromOld=orig&&(orig.getAttribute('src')||orig.getAttribute('data-src'));
       // Plate dishes must show food on plates, not the old branded takeaway boxes.
-      image.src=(kind==='sandwiches' || kind==='pasta' || en==='Chicken Tenders Meal') && fallback ? fallback : (fromOld||fallback||'assets/category-foodmenu.webp');
+      image.src=(kind==='sandwiches' || kind==='pasta') && fallback ? fallback : (fromOld||fallback||'assets/category-foodmenu.webp');
       image.onerror=()=>{image.onerror=null;image.src='assets/category-foodmenu.webp';};
       const name=create('h4','cf-name',en);
       const nameAr=create('span','', '('+ar+')');nameAr.lang='ar';nameAr.dir='rtl';name.append(nameAr);
