@@ -15,7 +15,7 @@
     ["Iced Hazelnut Matcha","4.50"],
     ["Iced Caramel Matcha","4.50"],
     ["Iced Vanilla Matcha","4.50"],
-    ["Iced Strawberry Matcha","4.00"],
+    ["Iced Strawberry Matcha","4.50"],
     ['Americano','1.95'],
     ['American Coffee','1.95'],
     ['Espresso','1.50'],
