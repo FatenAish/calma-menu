@@ -16,9 +16,9 @@
     ["Iced Caramel Matcha","4.50"],
     ["Iced Vanilla Matcha","4.50"],
     ["Iced Strawberry Matcha","4.50"],
-    ['Americano','1.95'],
-    ['American Coffee','1.95'],
-    ['Espresso','1.50'],
+    ['Americano','1.99'],
+    ['American Coffee','1.99'],
+    ['Espresso','1.99'],
     ['Cappuccino','2.50'],
     ['Latte','3.00'],
     ['Dark Mocha','3.50'],
@@ -46,33 +46,33 @@
     ['Hot Chocolate','3.50'],
     ['Gemini Hot Chocolate','5.00'],
     ['Sahlab','3.00'],
-    ['Hot Lentil','2.00'],
+    ['Hot Lentil','2.50'],
     ['Hot Strawberry Drink','3.00'],
     ['Nescafe','2.50'],
     ['Iced Tea','2.25'],
     ['Barbican','2.25'],
-    ['Matrix','1.75'],
+    ['Matrix','1.99'],
     ['Energy Drink','2.25'],
-    ['Black Tea','1.50'],
-    ['Green Tea','1.50'],
-    ['Cardamom Tea','1.50'],
+    ['Black Tea','1.99'],
+    ['Green Tea','1.99'],
+    ['Cardamom Tea','1.99'],
     ['Karak Tea','2.50'],
-    ['Milk Tea','2.00'],
-    ['Chamomile','1.95'],
-    ['Anise','1.95'],
-    ['Sage','1.95'],
-    ['Zhourat','1.95'],
-    ['Hot Hibiscus','1.95'],
+    ['Milk Tea','2.50'],
+    ['Chamomile','1.99'],
+    ['Anise','1.99'],
+    ['Sage','1.99'],
+    ['Zhourat','1.99'],
+    ['Hot Hibiscus','1.99'],
     ['Iced Hibiscus','2.50'],
-    ['Ginger Tea','1.95'],
-    ['Honey Lemon','1.95'],
+    ['Ginger Tea','1.99'],
+    ['Honey Lemon','1.99'],
     ['Water','0.50']
   ]);
   const regularTeaSizes = new Set(['Black Tea','Green Tea','Cardamom Tea']);
   // Served by cup or pot; Karak tea and herbs keep their own prices.
-  const teaSizes = [['كاسة','1.75'],['إبريق','3.50']];
-  const turkishSizes = [['سنجل','1.75'],['دبل','2.50']];
-  const espressoSizes = [['سنجل','1.50'],['دبل','2.50']];
+  const teaSizes = [['كاسة','1.99'],['إبريق','3.50']];
+  const turkishSizes = [['سنجل','1.99'],['دبل','2.50']];
+  const espressoSizes = [['سنجل','1.99'],['دبل','2.50']];
   const teaStyle = document.createElement('style');
   teaStyle.textContent = "\n/* Tea rows get their own three-column layout so the two prices never leave\n   the product card, instead of offsetting the original price with left/right. */\n.product-card.calma-tea-card {\n  display: grid !important;\n  grid-template-columns: 108px minmax(0,1fr) 126px !important;\n  column-gap: 16px !important;\n  align-items: center !important;\n  width: 100% !important;\n  max-width: 100% !important;\n  box-sizing: border-box !important;\n  min-width: 0 !important;\n  overflow: visible !important;\n}\n.product-card.calma-tea-card .product-image-wrap {\n  grid-column: 1 !important;\n  grid-row: 1 !important;\n  min-width: 0 !important;\n  max-width: 108px !important;\n  margin: 0 !important;\n}\n.product-card.calma-tea-card .product-copy {\n  grid-column: 2 !important;\n  grid-row: 1 !important;\n  min-width: 0 !important;\n  margin: 0 !important;\n  overflow-wrap: break-word;\n}\n.product-card.calma-tea-card .product-price.calma-tea-prices {\n  grid-column: 3 !important;\n  grid-row: 1 !important;\n  position: static !important;\n  inset: auto !important;\n  left: auto !important;\n  right: auto !important;\n  transform: none !important;\n  float: none !important;\n  display: flex !important;\n  flex-direction: column !important;\n  justify-self: stretch !important;\n  align-items: stretch !important;\n  gap: 8px !important;\n  width: 100% !important;\n  min-width: 0 !important;\n  max-width: none !important;\n  box-sizing: border-box !important;\n  padding: 0 !important;\n  margin: 0 !important;\n  text-align: right !important;\n  overflow: visible !important;\n}\n.product-card.calma-tea-card .calma-tea-option {\n  display: grid !important;\n  grid-template-columns: minmax(0,1fr) 50px !important;\n  align-items: center !important;\n  column-gap: 6px !important;\n  width: 100% !important;\n  min-width: 0 !important;\n  box-sizing: border-box !important;\n  white-space: nowrap !important;\n}\n.product-card.calma-tea-card .calma-tea-size {\n  font-size: 13px !important;\n  color: #866751 !important;\n  text-align: right !important;\n  direction: rtl !important;\n}\n.product-card.calma-tea-card .calma-tea-option .price {\n  display: block !important;\n  position: static !important;\n  width: 50px !important;\n  min-width: 0 !important;\n  margin: 0 !important;\n  padding: 0 !important;\n  text-align: right !important;\n  color: #60432e !important;\n  font-size: 18px !important;\n  font-weight: 700 !important;\n  line-height: 1.35 !important;\n  font-variant-numeric: tabular-nums !important;\n  white-space: nowrap !important;\n}\n@media (max-width: 620px) {\n  .product-card.calma-tea-card {\n    grid-template-columns: 76px minmax(0,1fr) 100px !important;\n    column-gap: 9px !important;\n  }\n  .product-card.calma-tea-card .product-image-wrap {max-width:76px !important;}\n  .product-card.calma-tea-card .calma-tea-option {\n    grid-template-columns: minmax(0,1fr) 42px !important;\n    column-gap: 3px !important;\n  }\n  .product-card.calma-tea-card .calma-tea-option .price {\n    width: 42px !important;\n    font-size: 16px !important;\n  }\n  .product-card.calma-tea-card .calma-tea-size {font-size: 12px !important;}\n}\n@media (max-width: 365px) {\n  .product-card.calma-tea-card {\n    grid-template-columns: 62px minmax(0,1fr) 95px !important;\n    column-gap: 7px !important;\n  }\n  .product-card.calma-tea-card .product-image-wrap {max-width:62px !important;}\n}";
   document.head.append(teaStyle);
