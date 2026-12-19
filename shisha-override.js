@@ -32,20 +32,6 @@
     ['Extras','Head Replacement','تغيير رأس','2.00'],
     ['Extras','Hose Replacement','تجديد بربيش صحي','0.50']
   ];
-  // Water is a drink; keep its new price even if the shisha section cannot be found.
-  const waterCards=[...document.querySelectorAll('article.product-card[data-menu-name]')]
-    .filter(c=>(c.dataset.menuName||'').trim().toLowerCase()==='water');
-  for(const card of waterCards){
-    const price=card.querySelector('.price');
-    if(price){
-      price.textContent='0.50';
-      price.setAttribute('data-price','0.50');
-      price.setAttribute('aria-label','0.50 JOD');
-    }else{
-      const wrap=card.querySelector('.product-price');
-      if(wrap)wrap.textContent='0.50 JOD';
-    }
-  }
   let root=['shishaMenu','shishaSection','shisha-menu','shisha','shishaProducts','shishaFlavours']
     .map(id=>document.getElementById(id)).find(Boolean);
   if(!root){
@@ -138,5 +124,5 @@
       shishaCard.parentElement.insertBefore(shishaCard,beveragesCard);
     }
   }
-  console.info('Calma: shisha menu updated, '+products.length+' rows; water 0.50 JOD');
+  console.info('Calma: shisha menu updated, '+products.length+' rows');
 })();
