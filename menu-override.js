@@ -49,7 +49,7 @@
     ['Hot Lentil','2.50'],
     ['Hot Strawberry Drink','3.00'],
     ['Nescafe','2.50'],
-    ['Iced Tea','2.25'],
+    ['Iced Tea','2.50'],
     ['Barbican','2.25'],
     ['Matrix','1.99'],
     ['Energy Drink','2.25'],
