@@ -66,7 +66,7 @@
     ['Iced Hibiscus','2.50'],
     ['Ginger Tea','1.99'],
     ['Honey Lemon','1.99'],
-    ['Water','0.90']
+    ['Water','0.60']
   ]);
   const regularTeaSizes = new Set(['Black Tea','Green Tea','Cardamom Tea']);
   // Served by cup or pot; Karak tea and herbs keep their own prices.
