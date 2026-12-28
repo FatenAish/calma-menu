@@ -1,7 +1,7 @@
-/* CALMA food menu reactivated 2026-10-19: 12 approved items, previous photos reused. */
+/* CALMA food menu */
 (() => {
   const categories = [
-["sandwiches","Sandwiches","الساندويشات"],
+["wraps","Wraps","راب"],
 ["salads","Salads","السلطات"],
 ["pasta","Appetizers","المقبلات"],
     [
@@ -12,10 +12,10 @@
 ];
   // [group, English name, Arabic name, JOD price, meal alternative, previous photo names, previous fallback photo]
   const items = [
-["sandwiches","Turkey & Cheese Sandwich","ساندويش تيركي وجبنة","2.50",null,[],"assets/turkey-white.webp"],
-["sandwiches","Turkey & Cheese Sandwich – Brown Bread","ساندويش تيركي وجبنة خبز أسمر","3.50",null,[],"assets/turkey-brown.webp"],
-["sandwiches","Halloumi Sandwich","ساندويش حلوم","2.50",null,[],"assets/halloumi-white.webp"],
-["sandwiches","Halloumi Sandwich – Brown Bread","ساندويش حلوم خبز أسمر","3.25",null,[],"assets/halloumi-brown.webp"],
+["wraps","Turkey & Cheese Wrap","راب تيركي وجبنة","2.50",null,[],"assets/turkey-wrap.webp"],
+["wraps","Turkey & Cheese Wrap – Brown Bread","راب تيركي وجبنة بخبز أسمر","3.50",null,[],"assets/turkey-wrap.webp"],
+["wraps","Halloumi Wrap","راب حلوم","2.50",null,[],"assets/halloumi-wrap.webp"],
+["wraps","Halloumi Wrap – Brown Bread","راب حلوم بخبز أسمر","3.25",null,[],"assets/halloumi-wrap.webp"],
 ["salads","Pasta Salad","سلطة باستا","2.50",null,[],"assets/pasta-salad.webp"],
 ["salads","Vegetable & Nut Salad with Halloumi","سلطة الخضار والمكسرات بالحلوم","2.50",null,[],"data:image/webp;base64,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"],
 ["pasta","Yalanji (Stuffed Grape Leaves)","يلانجي محشي","2.50",null,[],"assets/yalanji.webp"],
@@ -102,7 +102,7 @@
       const orig=findImage(imageNames);
       const fromOld=orig&&(orig.getAttribute('src')||orig.getAttribute('data-src'));
       // Plate dishes must show food on plates, not the old branded takeaway boxes.
-      image.src=(kind==='sandwiches' || kind==='pasta') && fallback ? fallback : (fromOld||fallback||'assets/category-foodmenu.webp');
+      image.src=(kind==='wraps' || kind==='pasta') && fallback ? fallback : (fromOld||fallback||'assets/category-foodmenu.webp');
       image.onerror=()=>{image.onerror=null;image.src='assets/category-foodmenu.webp';};
       const name=create('h4','cf-name',en);
       const nameAr=create('span','', '('+ar+')');nameAr.lang='ar';nameAr.dir='rtl';name.append(nameAr);
@@ -114,14 +114,14 @@
       const line=(amount,desc)=>{
         const block=create('div','cf-price'+(desc?'':' cf-price-only'));
         if(desc){
-          block.append(create('span','cf-price-label',desc==='Sandwich'?'Sandwich':'Meal'));
+          block.append(create('span','cf-price-label',desc));
         }
         const amountBox=create('div','cf-amount');
         amountBox.append(create('strong','',amount),create('small','','JOD'));
         block.append(amountBox);
         return block;
       };
-      prices.append(line(price,meal?'Sandwich':null));
+      prices.append(line(price,meal?(kind==='wraps'?'Wrap':'Sandwich'):null));
       if(en==='Pasta Salad'){
         const chicken=create('div','cf-chicken-addon');
         chicken.style.cssText='width:100%;box-sizing:border-box;text-align:right;font:400 12px/1.5 Tajawal,Arial,sans-serif;color:#806b5d;padding:0 0 2px';
