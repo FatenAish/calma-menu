@@ -72,7 +72,7 @@
   ]);
   const regularTeaSizes = new Set(['Black Tea','Green Tea','Cardamom Tea']);
   // Served by cup or pot; Karak tea and herbs keep their own prices.
-  const teaSizes = [['كاسة','1.99'],['إبريق','3.50']];
+  const teaSizes = [['كاسة','1.99'],['إبريق','4.00']];
   const turkishSizes = [['سنجل','1.99'],['دبل','2.75']];
   const espressoSizes = [['سنجل','1.99'],['دبل','2.50']];
   const teaStyle = document.createElement('style');
